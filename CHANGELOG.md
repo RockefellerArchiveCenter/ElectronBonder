@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.2.10](https://github.com/RockefellerArchiveCenter/ElectronBonder/compare/ElectronBonder-v2.2.9...ElectronBonder-v2.2.10) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Scheduled dependency updates ([6332172](https://github.com/RockefellerArchiveCenter/ElectronBonder/commit/6332172a573df8662885b7e7460303befe40163e))
+* **deps:** Scheduled dependency updates ([6332172](https://github.com/RockefellerArchiveCenter/ElectronBonder/commit/6332172a573df8662885b7e7460303befe40163e))
+* **deps:** Scheduled dependency updates ([c29da44](https://github.com/RockefellerArchiveCenter/ElectronBonder/commit/c29da44e799ef03b80029adb48262cda29e463ae))
+* **deps:** Scheduled dependency updates ([c29da44](https://github.com/RockefellerArchiveCenter/ElectronBonder/commit/c29da44e799ef03b80029adb48262cda29e463ae))
+* **deps:** Scheduled dependency updates ([f78da73](https://github.com/RockefellerArchiveCenter/ElectronBonder/commit/f78da739fc96f2c57a8fd065bb5d5ab6e1a93f39))
+* revert pre-commit changes ([7e63218](https://github.com/RockefellerArchiveCenter/ElectronBonder/commit/7e63218f5064dd5e5ac40d484d5bc28c84876dc0))
+
 ## [2.2.9](https://github.com/RockefellerArchiveCenter/ElectronBonder/compare/ElectronBonder-v2.2.8...ElectronBonder-v2.2.9) (2026-11-02)
 
 
